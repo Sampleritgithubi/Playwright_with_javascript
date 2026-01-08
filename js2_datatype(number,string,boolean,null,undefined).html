@@ -1,0 +1,35 @@
+<html>
+
+<head>
+</head>
+<body>
+<!--create button-->
+<button id="Mybtn">ClickMe</button>
+<!--Create empty para-->
+<p id="MyData"> </p>
+<!--create input text option-->
+<input type="tex/">
+
+<!--create 2 static message-->
+<p id="demo1">This is static message</p>
+<p id="demo2">Hello</p>
+
+<!--Scripting needs to be done post body-->
+<!--creating methods-->
+<script>
+
+
+    document.getElementById("demo1").innerHTML="this is dynamic message"
+    document.getElementById("demo2").innerHTML="hello javacript"
+    document.getElementById("Mybtn").onclick=displayDate;
+
+    function displayDate()
+    {
+        document.getElementById("mydate").innerHTML=Date();
+    }
+
+
+</script>
+
+</body>
+</html>

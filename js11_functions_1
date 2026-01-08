@@ -1,0 +1,62 @@
+//Functions
+/* Functions are fundamental building blocks in all programming.
+
+Functions are reusable block of code designed to perform a particular task.
+
+Functions are executed when they are "called" or "invoked".
+javascript function is a block of statment which will perofrm the action
+- A javascript function is ececuted when something invokes it
+*/
+
+//demo 1
+
+//to use function use keyword function
+//passing parameters
+/*
+function addition(a,b)
+{
+    console.log(a+b)
+}
+
+
+//it has two arguments then we should all the value to argument
+addition(100,200) .  //here function will print the value in console
+*/
+
+//Demo-2
+//function will returm the value
+
+
+/*
+
+function add(c,d) 
+{ 
+    return(c+d); 
+}
+let result=add(10,20)
+console.log(result) // This will correctly log 30
+
+*/
+/*
+//Function without taking any argument
+function greeting()
+{
+    console.log("Good morning")
+}
+
+//call the function use the name
+greeting();
+
+*/
+
+//return the value
+//with taking argument
+function greeting2()
+{
+    console.log("hey whats app")
+}
+
+let msg=greeting2()
+console.log(greeting2());
+
+

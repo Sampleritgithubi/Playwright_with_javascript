@@ -1,0 +1,85 @@
+//There are different types of operators
+/*
+1.arithematic operator
+2.assignemenet operator
+3.comparsion operator
+4.logical operator
+5.terinarry operator
+*/
+
+/*Operator	Description	Example	Result
++	Addition	5 + 2	7
+-	Subtraction	5 - 2	3
+*	Multiplication	5 * 2	10
+/	Division	5 / 2	2.5
+%	Modulus (remainder)	5 % 2	1
+**	Exponentiation	5 ** 2	25
+++	Increment	x++	increases x by 1
+--	Decrement	x--	decreases x by 1 */
+
+//example
+let x = 5;
+console.log(++x); // 6
+console.log(x++); 
+
+//assignment operator
+/* assignment operators?
+
+Answer:
+They assign values to variables.
+
+Operator	Example	Equivalent To
+=	x = 5	x = 5
++=	x += 3	x = x + 3
+-=	x -= 3	x = x - 3
+*=	x *= 3	x = x * 3
+/=	x /= 3	x = x / 3
+%=	x %= 3	x = x % 3*/
+
+
+//compariosn operator
+/*
+comparison operators?
+
+Answer:
+They compare two values and return a Boolean (true or false).
+
+Operator	Example	Result
+==	5 == "5"	true
+===	5 === "5"	false
+!=	5 != "5"	false
+!==	5 !== "5"	true
+>	7 > 5	true
+<	5 < 7	true
+>=	7 >= 7	true
+<=	5 <= 2	false
+ */
+
+//Logical operator
+
+/*
+logical operators?
+
+Answer:
+They are used to combine or invert Boolean values.
+
+Operator	Description	Example	Result
+&&	Logical AND	true && false	false
+`		`	Logical OR
+!	Logical NOT	!true	false
+
+
+1) And-- && both need to be true to give o/p as true
+2) OR- || any one needs to be true to give o/p as true
+3) Not !-  it will the out as oppiste
+
+
+*/
+
+
+
+//terinary operator
+let age = 20;
+let canVote = (age >= 18) ? "Yes" : "No";
+
+console.log(canVote); // "Yes"
